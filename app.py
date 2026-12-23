@@ -19,6 +19,7 @@ st.markdown(
     """
     <style>
         :root {
+            color-scheme: light;
             --orange: #ff7a00;
             --orange-dark: #ea6c00;
             --orange-soft: #fff5ec;
@@ -94,32 +95,42 @@ st.markdown(
             box-shadow: 0 14px 36px rgba(35, 35, 35, 0.07);
         }
 
-        div[data-testid="stFileUploaderDropzone"] {
-            min-height: 210px;
+        [data-testid="stFileUploaderDropzone"] {
+            min-height: 76px;
             border: 2px dashed rgba(255, 122, 0, 0.52);
             border-radius: 17px;
-            background: linear-gradient(135deg, #fffaf5, #fffefd);
+            background: #fff8ef !important;
+            color: #252525 !important;
             transition: border-color 0.18s ease, background 0.18s ease;
         }
 
-        div[data-testid="stFileUploaderDropzone"]:hover {
+        [data-testid="stFileUploaderDropzone"]:hover {
             border-color: var(--orange);
-            background: var(--orange-soft);
+            background: #fff0e2 !important;
         }
 
-        div[data-testid="stFileUploaderDropzone"] button {
+        [data-testid="stFileUploaderDropzone"] button {
             min-height: 43px;
             padding: 0 22px;
             border: 0 !important;
             border-radius: 12px !important;
             color: #ffffff !important;
-            background: var(--orange) !important;
+            background: #b94f00 !important;
             font-weight: 850 !important;
             box-shadow: 0 9px 20px rgba(255, 122, 0, 0.22) !important;
         }
 
-        div[data-testid="stFileUploaderDropzone"] button:hover {
-            background: var(--orange-dark) !important;
+        [data-testid="stFileUploaderDropzone"] small,
+        [data-testid="stFileUploaderDropzone"] [data-testid="stFileUploaderDropzoneInstructions"] {
+            color: #555555 !important;
+        }
+
+        [data-testid="stFileUploaderDropzone"] button * {
+            color: #ffffff !important;
+        }
+
+        [data-testid="stFileUploaderDropzone"] button:hover {
+            background: #9f4000 !important;
         }
 
         div[data-testid="stFileUploaderFile"] {
