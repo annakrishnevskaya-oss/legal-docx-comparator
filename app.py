@@ -115,18 +115,28 @@ st.markdown(
             border: 0 !important;
             border-radius: 12px !important;
             color: #ffffff !important;
+            -webkit-text-fill-color: #ffffff !important;
             background: #b94f00 !important;
             font-weight: 850 !important;
             box-shadow: 0 9px 20px rgba(255, 122, 0, 0.22) !important;
         }
 
-        [data-testid="stFileUploaderDropzone"] small,
-        [data-testid="stFileUploaderDropzone"] [data-testid="stFileUploaderDropzoneInstructions"] {
-            color: #555555 !important;
+        /* Style the actual nested span as well as its container in both theme modes. */
+        [data-testid="stFileUploaderDropzone"] [data-testid="stFileUploaderDropzoneInstructions"],
+        [data-testid="stFileUploaderDropzone"] [data-testid="stFileUploaderDropzoneInstructions"] *,
+        [data-testid="stFileUploaderDropzone"] small {
+            color: #303030 !important;
+            -webkit-text-fill-color: #303030 !important;
+            opacity: 1 !important;
+            font-size: 14px !important;
+            font-weight: 600 !important;
+            visibility: visible !important;
         }
 
         [data-testid="stFileUploaderDropzone"] button * {
             color: #ffffff !important;
+            -webkit-text-fill-color: #ffffff !important;
+            opacity: 1 !important;
         }
 
         [data-testid="stFileUploaderDropzone"] button:hover {
