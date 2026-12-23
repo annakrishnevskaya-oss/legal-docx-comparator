@@ -18,6 +18,8 @@ st.set_page_config(
 st.markdown(
     """
     <style>
+        footer, [data-testid='stFooter'], [data-testid='stAppFooter'], [data-testid='stStatusWidget'], [data-testid='stAppCreatorAvatar'], [data-testid='stAppCreatorName'] {display:none !important;}
+
         :root {
             color-scheme: light;
             --orange: #ff7a00;
